@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'">
+<title>Little Explorer</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main id="stage" aria-live="polite"></main>
+
+<button id="home" class="corner" hidden aria-label="Hold to go back">🏠<span class="ring"></span></button>
+
+<section id="menu">
+  <h1 id="title"></h1>
+  <div id="tiles"></div>
+  <p id="tip"></p>
+  <div id="settings">
+    <label><span data-ui="language"></span>
+      <select id="lang"><option value="en">English</option><option value="es">Español</option><option value="he">עברית</option></select></label>
+    <label><span data-ui="sound"></span> <input type="checkbox" id="sound" checked></label>
+    <label><span data-ui="breakAfter"></span>
+      <select id="timer"><option value="5">5</option><option value="10" selected>10</option><option value="15">15</option><option value="0">∞</option></select></label>
+    <button id="full" data-ui="fullscreen"></button>
+  </div>
+</section>
+
+<section id="bye" hidden>
+  <div class="big">🌙🐻💤</div>
+  <h2 data-ui="byeTitle"></h2>
+  <p data-ui="byeTip"></p>
+  <button id="again" class="hold"><span data-ui="holdAgain"></span><span class="ring"></span></button>
+</section>
+
+<script src="js/content.js"></script>
+<script src="js/art.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/activities.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
