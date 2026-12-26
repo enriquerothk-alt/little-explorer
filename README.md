@@ -27,7 +27,7 @@ There are no scores and no way to lose.
 ## For grown-ups
 
 - **Languages:** English, Español, עברית. The computer's own voices are used; you can also say the words yourself.
-- **Leaving an activity:** hold the 🏠 button for 1.5 seconds.
+- **Leaving an activity:** click the 🏠 button.
 - **Break screen:** appears after 10 minutes of play (change it on the menu).
 - **Keys:** shortcuts with ⌘ or Ctrl still reach the computer, so stay next to him.
 - **Screen time:** pediatric guidance for this age is short sessions, watched and talked about together. Each activity has a tip for carrying it into real play.

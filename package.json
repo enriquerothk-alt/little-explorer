@@ -1,6 +1,6 @@
 {
   "name": "little-explorer",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A gentle parent-and-child computer game for toddlers",
   "private": true,
   "scripts": { "test": "node --test" }

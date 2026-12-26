@@ -50,7 +50,7 @@
   }
   function showMenu() { close(); menu.hidden = false; home.hidden = true; }
 
-  /* Grown-up buttons need a long press so little fingers cannot leave by accident. */
+  /* The break screen needs a long press, so little fingers cannot skip the break. */
   function hold(button, done) {
     let id;
     const cancel = () => { clearTimeout(id); button.classList.remove('holding'); };
@@ -61,7 +61,7 @@
     });
     ['pointerup', 'pointerleave', 'pointercancel'].forEach(n => button.addEventListener(n, cancel));
   }
-  hold(home, showMenu);
+  home.addEventListener('click', showMenu);
   hold($('again'), () => { played = 0; bye.hidden = true; showMenu(); });
 
   /* Break reminder: counts only time spent inside an activity with the window visible. */
